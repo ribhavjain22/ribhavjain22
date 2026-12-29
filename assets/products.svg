@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="732" viewBox="0 0 1200 732"><rect width="1200" height="732" rx="24" fill="#050816"/><g transform="translate(24,24)"><rect width="560" height="212" rx="20" fill="#0b1026" stroke="#22c55e" stroke-opacity=".7" stroke-width="1.5"/>
+ <circle cx="520" cy="24" r="72" fill="#22c55e" opacity=".14"/>
+ <text x="32" y="52" font-family="Segoe UI,Arial" font-size="28" font-weight="800" fill="#fff">FORMA</text>
+ <rect x="360" y="24" width="168" height="36" rx="18" fill="#22c55e" opacity=".18" stroke="#22c55e"/>
+ <text x="444" y="48" text-anchor="middle" font-family="Segoe UI,Arial" font-size="15" font-weight="700" fill="#22c55e">3,411 commits</text>
+ <text x="32" y="92" font-family="Segoe UI,Arial" font-size="19" font-weight="600" fill="#22c55e">Health app people open daily</text><text x="32" y="138" font-family="Segoe UI,Arial" font-size="17" fill="#94a3b8">AI meal logging that searches real branded-food nutrition</text><text x="32" y="164" font-family="Segoe UI,Arial" font-size="17" fill="#94a3b8">instead of guessing. Offline-first Android + web,</text><text x="32" y="190" font-family="Segoe UI,Arial" font-size="17" fill="#94a3b8">migrating to native Kotlin for speed.</text></g><g transform="translate(608,24)"><rect width="560" height="212" rx="20" fill="#0b1026" stroke="#22d3ee" stroke-opacity=".7" stroke-width="1.5"/>
+ <circle cx="520" cy="24" r="72" fill="#22d3ee" opacity=".14"/>
+ <text x="32" y="52" font-family="Segoe UI,Arial" font-size="28" font-weight="800" fill="#fff">CLOUDDECK</text>
+ <rect x="360" y="24" width="168" height="36" rx="18" fill="#22d3ee" opacity=".18" stroke="#22d3ee"/>
+ <text x="444" y="48" text-anchor="middle" font-family="Segoe UI,Arial" font-size="15" font-weight="700" fill="#22d3ee">1,255 commits</text>
+ <text x="32" y="92" font-family="Segoe UI,Arial" font-size="19" font-weight="600" fill="#22d3ee">One file manager for every cloud</text><text x="32" y="138" font-family="Segoe UI,Arial" font-size="17" fill="#94a3b8">OneDrive, Google Drive and MEGA in a single native app —</text><text x="32" y="164" font-family="Segoe UI,Arial" font-size="17" fill="#94a3b8">built to replace Windows Explorer and every Open/Save</text><text x="32" y="190" font-family="Segoe UI,Arial" font-size="17" fill="#94a3b8">dialog.</text></g><g transform="translate(24,260)"><rect width="560" height="212" rx="20" fill="#0b1026" stroke="#f472b6" stroke-opacity=".7" stroke-width="1.5"/>
+ <circle cx="520" cy="24" r="72" fill="#f472b6" opacity=".14"/>
+ <text x="32" y="52" font-family="Segoe UI,Arial" font-size="28" font-weight="800" fill="#fff">WALLPAPER CAROUSEL</text>
+ <rect x="360" y="24" width="168" height="36" rx="18" fill="#f472b6" opacity=".18" stroke="#f472b6"/>
+ <text x="444" y="48" text-anchor="middle" font-family="Segoe UI,Arial" font-size="15" font-weight="700" fill="#f472b6">784 commits</text>
+ <text x="32" y="92" font-family="Segoe UI,Arial" font-size="19" font-weight="600" fill="#f472b6">Fresh wallpapers, zero idle cost</text><text x="32" y="138" font-family="Segoe UI,Arial" font-size="17" fill="#94a3b8">New wallpapers daily for Windows and Android from a</text><text x="32" y="164" font-family="Segoe UI,Arial" font-size="17" fill="#94a3b8">silent backend that uses no CPU or RAM while idle.</text></g><g transform="translate(608,260)"><rect width="560" height="212" rx="20" fill="#0b1026" stroke="#f59e0b" stroke-opacity=".7" stroke-width="1.5"/>
+ <circle cx="520" cy="24" r="72" fill="#f59e0b" opacity=".14"/>
+ <text x="32" y="52" font-family="Segoe UI,Arial" font-size="28" font-weight="800" fill="#fff">SMARTXPENSE</text>
+ <rect x="360" y="24" width="168" height="36" rx="18" fill="#f59e0b" opacity=".18" stroke="#f59e0b"/>
+ <text x="444" y="48" text-anchor="middle" font-family="Segoe UI,Arial" font-size="15" font-weight="700" fill="#f59e0b">514 commits</text>
+ <text x="32" y="92" font-family="Segoe UI,Arial" font-size="19" font-weight="600" fill="#f59e0b">Personal finance from bank SMS</text><text x="32" y="138" font-family="Segoe UI,Arial" font-size="17" fill="#94a3b8">Turns bank alerts into budgets automatically, with live</text><text x="32" y="164" font-family="Segoe UI,Arial" font-size="17" fill="#94a3b8">mutual-fund NAV and stock prices.</text></g><g transform="translate(24,496)"><rect width="560" height="212" rx="20" fill="#0b1026" stroke="#818cf8" stroke-opacity=".7" stroke-width="1.5"/>
+ <circle cx="520" cy="24" r="72" fill="#818cf8" opacity=".14"/>
+ <text x="32" y="52" font-family="Segoe UI,Arial" font-size="28" font-weight="800" fill="#fff">HALO</text>
+ <rect x="360" y="24" width="168" height="36" rx="18" fill="#818cf8" opacity=".18" stroke="#818cf8"/>
+ <text x="444" y="48" text-anchor="middle" font-family="Segoe UI,Arial" font-size="15" font-weight="700" fill="#818cf8">214 commits</text>
+ <text x="32" y="92" font-family="Segoe UI,Arial" font-size="19" font-weight="600" fill="#818cf8">A dynamic bar for Windows</text><text x="32" y="138" font-family="Segoe UI,Arial" font-size="17" fill="#94a3b8">Rust, GPU-rendered taskbar/dock aiming for Mac-level</text><text x="32" y="164" font-family="Segoe UI,Arial" font-size="17" fill="#94a3b8">smoothness on Windows — 1ms frame times.</text></g><g transform="translate(608,496)"><rect width="560" height="212" rx="20" fill="#0b1026" stroke="#a78bfa" stroke-opacity=".7" stroke-width="1.5"/>
+ <circle cx="520" cy="24" r="72" fill="#a78bfa" opacity=".14"/>
+ <text x="32" y="52" font-family="Segoe UI,Arial" font-size="28" font-weight="800" fill="#fff">STEER-U</text>
+ <rect x="360" y="24" width="168" height="36" rx="18" fill="#a78bfa" opacity=".18" stroke="#a78bfa"/>
+ <text x="444" y="48" text-anchor="middle" font-family="Segoe UI,Arial" font-size="15" font-weight="700" fill="#a78bfa">Founding team</text>
+ <text x="32" y="92" font-family="Segoe UI,Arial" font-size="19" font-weight="600" fill="#a78bfa">Guidance platform, Chief Architect</text><text x="32" y="138" font-family="Segoe UI,Arial" font-size="17" fill="#94a3b8">Pairs computerised prediction with registered</text><text x="32" y="164" font-family="Segoe UI,Arial" font-size="17" fill="#94a3b8">counsellors. I own the product architecture end to end.</text></g></svg>
