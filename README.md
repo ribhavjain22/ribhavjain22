@@ -2,32 +2,22 @@
 
 <p align="center"><img src="assets/typing.svg" alt="Currently building Forma, Halo, CloudDeck, SmartXpense"/></p>
 
-<img src="assets/city.svg" alt="Project city — Forma, Halo, CloudDeck, SmartXpense, Wallpaper Carousel, Steer-U" width="100%"/>
+I am a builder. Since graduating from **Shiv Nadar University (B.Tech CSE, 2025)** I have worked as a software engineer at **Chegg India** and now as **Chief Architect (founding team) at Steer-U**, a guidance platform pairing computerised prediction with registered counsellors. Outside work I design, build and ship complete products on my own — Android, Windows and web — because I learn fastest by putting real software in real hands.
 
-<img src="assets/projects.svg" alt="Project cards" width="100%"/>
+<img src="assets/proof.svg" alt="6,178 commits across 5 products, 45 repositories, 5 products shipping with auto-updates" width="100%"/>
 
-<img src="assets/orbit.svg" alt="Tech stack orbit — Rust, Kotlin, TypeScript, Python, Next.js, Firebase, Compose, wgpu" width="100%"/>
+<img src="assets/products.svg" alt="Forma, CloudDeck, Wallpaper Carousel, SmartXpense, Halo, Steer-U — with commit counts" width="100%"/>
 
-<img src="assets/dashboard.svg" alt="Holographic ID badge and measured build-time improvements" width="100%"/>
+<img src="assets/city.svg" alt="Project city" width="100%"/>
 
-Chief Architect (founding team) at **Steer-U**, building a guidance platform that pairs computerised prediction with registered counselling. B.Tech CSE, Shiv Nadar University (2025). Previously software engineer at Chegg India (data/ETL, Business Intelligence). Most of my current work lives in private repositories — this profile is the visual version.
+<img src="assets/orbit.svg" alt="Tech stack orbit" width="100%"/>
 
-## GitHub activity
+## What makes my work different
 
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=ribhavjain22&show_icons=true&count_private=true&include_all_commits=true&theme=tokyonight&hide_border=true" alt="GitHub stats" height="180"/>
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=ribhavjain22&theme=tokyonight&hide_border=true" alt="GitHub streak" height="180"/>
-</p>
-
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ribhavjain22/ribhavjain22/output/github-contribution-grid-snake-dark.svg"/>
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/ribhavjain22/ribhavjain22/output/github-contribution-grid-snake.svg"/>
-    <img alt="Contribution snake" src="https://raw.githubusercontent.com/ribhavjain22/ribhavjain22/output/github-contribution-grid-snake.svg" width="100%"/>
-  </picture>
-</p>
-
-<img src="profile-3d-contrib/profile-night-rainbow.svg" alt="3D contribution graph" width="100%"/>
+- **Products, not projects.** Every app above ships to real devices with in-app auto-updates, installers and release pipelines I built myself — no manual installs, no abandoned demos.
+- **Performance you can measure.** Forma's native rewrite cut cold start from 2,286ms to 1,344ms in benchmarks; Halo renders frames in ~1ms; my build pipelines went from ~29 minutes to under 10 through profiling, not hope.
+- **Honesty as a feature.** When a claim in our product was not true, I changed the claim. When nutrition data cannot be verified, my app says so instead of inventing numbers.
+- **End to end.** Product thinking, architecture, UI, backend, releases and support — I own the whole loop, which is exactly why I now want to learn the business side formally.
 
 ## Elsewhere
 
