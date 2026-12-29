@@ -1,4 +1,4 @@
-<img src="assets/hero.svg" alt="Ribhav Jain — Chief Architect (founding team), Steer-U" width="100%"/>
+<img src="assets/hero-animated.gif" alt="Ribhav Jain — Chief Architect (founding team), Steer-U" width="100%"/>
 
 <p align="center"><img src="assets/typing.svg" alt="Currently building Forma, Halo, CloudDeck, SmartXpense"/></p>
 
