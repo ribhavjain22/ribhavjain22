@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="220" viewBox="0 0 1000 220">
+<defs>
+<linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+<stop offset="0" stop-color="#0f172a"><animate attributeName="stop-color" values="#0f172a;#1e1b4b;#0f172a" dur="8s" repeatCount="indefinite"/></stop>
+<stop offset="0.55" stop-color="#312e81"><animate attributeName="stop-color" values="#312e81;#0e7490;#312e81" dur="8s" repeatCount="indefinite"/></stop>
+<stop offset="1" stop-color="#0e7490"><animate attributeName="stop-color" values="#0e7490;#7c3aed;#0e7490" dur="8s" repeatCount="indefinite"/></stop>
+</linearGradient>
+</defs>
+<rect width="1000" height="220" rx="18" fill="url(#g)"/>
+<circle cx="880" cy="40" r="90" fill="#ffffff" opacity="0.06"><animate attributeName="cy" values="40;70;40" dur="7s" repeatCount="indefinite"/></circle>
+<circle cx="760" cy="190" r="60" fill="#ffffff" opacity="0.05"><animate attributeName="cy" values="190;160;190" dur="9s" repeatCount="indefinite"/></circle>
+<text x="48" y="92" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="52" font-weight="700" fill="#ffffff">Ribhav Jain</text>
+<text x="50" y="132" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="22" fill="#c7d2fe">Chief Architect (founding team) · Steer-U</text>
+<text x="50" y="168" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="18" fill="#a5f3fc">I build software end to end — fast, light, measured.</text>
+</svg>
