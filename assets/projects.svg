@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="448" viewBox="0 0 1200 448"><rect width="1200" height="448" rx="24" fill="#050816"/><g transform="translate(24,24)">
+<rect width="368" height="188" rx="20" fill="#052e16" stroke="#22c55e" stroke-opacity=".65" stroke-width="1.5"/>
+<circle cx="330" cy="28" r="70" fill="#22c55e" opacity=".18"/>
+<polygon points="318,22 352,40 318,58 284,40" fill="#22c55e" opacity=".9"/>
+<polygon points="284,40 318,58 318,96 284,78" fill="#22c55e" opacity=".45"/>
+<polygon points="352,40 318,58 318,96 352,78" fill="#22c55e" opacity=".25"/>
+<text x="28" y="58" font-family="Segoe UI,Helvetica,Arial" font-size="30" font-weight="800" fill="#ffffff">FORMA</text>
+<text x="28" y="92" font-family="Segoe UI,Helvetica,Arial" font-size="19" font-weight="600" fill="#22c55e">Offline-first fitness</text>
+<text x="28" y="126" font-family="Segoe UI,Helvetica,Arial" font-size="17" fill="#cbd5e1">AI meal logging with sourced</text>
+<text x="28" y="152" font-family="Segoe UI,Helvetica,Arial" font-size="17" fill="#94a3b8">nutrition · Kotlin Compose</text></g><g transform="translate(416,24)">
+<rect width="368" height="188" rx="20" fill="#1e1b4b" stroke="#818cf8" stroke-opacity=".65" stroke-width="1.5"/>
+<circle cx="330" cy="28" r="70" fill="#818cf8" opacity=".18"/>
+<polygon points="318,22 352,40 318,58 284,40" fill="#818cf8" opacity=".9"/>
+<polygon points="284,40 318,58 318,96 284,78" fill="#818cf8" opacity=".45"/>
+<polygon points="352,40 318,58 318,96 352,78" fill="#818cf8" opacity=".25"/>
+<text x="28" y="58" font-family="Segoe UI,Helvetica,Arial" font-size="30" font-weight="800" fill="#ffffff">HALO</text>
+<text x="28" y="92" font-family="Segoe UI,Helvetica,Arial" font-size="19" font-weight="600" fill="#818cf8">Rust dynamic bar</text>
+<text x="28" y="126" font-family="Segoe UI,Helvetica,Arial" font-size="17" fill="#cbd5e1">GPU-rendered taskbar/dock</text>
+<text x="28" y="152" font-family="Segoe UI,Helvetica,Arial" font-size="17" fill="#94a3b8">for Windows · buttery motion</text></g><g transform="translate(808,24)">
+<rect width="368" height="188" rx="20" fill="#083344" stroke="#22d3ee" stroke-opacity=".65" stroke-width="1.5"/>
+<circle cx="330" cy="28" r="70" fill="#22d3ee" opacity=".18"/>
+<polygon points="318,22 352,40 318,58 284,40" fill="#22d3ee" opacity=".9"/>
+<polygon points="284,40 318,58 318,96 284,78" fill="#22d3ee" opacity=".45"/>
+<polygon points="352,40 318,58 318,96 352,78" fill="#22d3ee" opacity=".25"/>
+<text x="28" y="58" font-family="Segoe UI,Helvetica,Arial" font-size="30" font-weight="800" fill="#ffffff">CLOUDDECK</text>
+<text x="28" y="92" font-family="Segoe UI,Helvetica,Arial" font-size="19" font-weight="600" fill="#22d3ee">Every cloud, one place</text>
+<text x="28" y="126" font-family="Segoe UI,Helvetica,Arial" font-size="17" fill="#cbd5e1">OneDrive · Drive · MEGA</text>
+<text x="28" y="152" font-family="Segoe UI,Helvetica,Arial" font-size="17" fill="#94a3b8">replacing native dialogs</text></g><g transform="translate(24,236)">
+<rect width="368" height="188" rx="20" fill="#451a03" stroke="#f59e0b" stroke-opacity=".65" stroke-width="1.5"/>
+<circle cx="330" cy="28" r="70" fill="#f59e0b" opacity=".18"/>
+<polygon points="318,22 352,40 318,58 284,40" fill="#f59e0b" opacity=".9"/>
+<polygon points="284,40 318,58 318,96 284,78" fill="#f59e0b" opacity=".45"/>
+<polygon points="352,40 318,58 318,96 352,78" fill="#f59e0b" opacity=".25"/>
+<text x="28" y="58" font-family="Segoe UI,Helvetica,Arial" font-size="30" font-weight="800" fill="#ffffff">SMARTXPENSE</text>
+<text x="28" y="92" font-family="Segoe UI,Helvetica,Arial" font-size="19" font-weight="600" fill="#f59e0b">Finance from SMS</text>
+<text x="28" y="126" font-family="Segoe UI,Helvetica,Arial" font-size="17" fill="#cbd5e1">Bank alerts to budgets</text>
+<text x="28" y="152" font-family="Segoe UI,Helvetica,Arial" font-size="17" fill="#94a3b8">MF NAV + stock tracking</text></g><g transform="translate(416,236)">
+<rect width="368" height="188" rx="20" fill="#500724" stroke="#f472b6" stroke-opacity=".65" stroke-width="1.5"/>
+<circle cx="330" cy="28" r="70" fill="#f472b6" opacity=".18"/>
+<polygon points="318,22 352,40 318,58 284,40" fill="#f472b6" opacity=".9"/>
+<polygon points="284,40 318,58 318,96 284,78" fill="#f472b6" opacity=".45"/>
+<polygon points="352,40 318,58 318,96 352,78" fill="#f472b6" opacity=".25"/>
+<text x="28" y="58" font-family="Segoe UI,Helvetica,Arial" font-size="30" font-weight="800" fill="#ffffff">WALLPAPER</text>
+<text x="28" y="92" font-family="Segoe UI,Helvetica,Arial" font-size="19" font-weight="600" fill="#f472b6">Fresh daily, silent</text>
+<text x="28" y="126" font-family="Segoe UI,Helvetica,Arial" font-size="17" fill="#cbd5e1">Windows + Android</text>
+<text x="28" y="152" font-family="Segoe UI,Helvetica,Arial" font-size="17" fill="#94a3b8">zero idle footprint</text></g><g transform="translate(808,236)">
+<rect width="368" height="188" rx="20" fill="#2e1065" stroke="#a78bfa" stroke-opacity=".65" stroke-width="1.5"/>
+<circle cx="330" cy="28" r="70" fill="#a78bfa" opacity=".18"/>
+<polygon points="318,22 352,40 318,58 284,40" fill="#a78bfa" opacity=".9"/>
+<polygon points="284,40 318,58 318,96 284,78" fill="#a78bfa" opacity=".45"/>
+<polygon points="352,40 318,58 318,96 352,78" fill="#a78bfa" opacity=".25"/>
+<text x="28" y="58" font-family="Segoe UI,Helvetica,Arial" font-size="30" font-weight="800" fill="#ffffff">STEER-U</text>
+<text x="28" y="92" font-family="Segoe UI,Helvetica,Arial" font-size="19" font-weight="600" fill="#a78bfa">Guidance platform</text>
+<text x="28" y="126" font-family="Segoe UI,Helvetica,Arial" font-size="17" fill="#cbd5e1">Prediction + registered</text>
+<text x="28" y="152" font-family="Segoe UI,Helvetica,Arial" font-size="17" fill="#94a3b8">counselling · founding team</text></g></svg>
