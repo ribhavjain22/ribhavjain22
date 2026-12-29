@@ -2,13 +2,15 @@
 
 <p align="center"><img src="assets/typing.svg" alt="Currently building Forma, Halo, CloudDeck, SmartXpense"/></p>
 
-Chief Architect (founding team) at **Steer-U**, building a guidance platform that pairs computerised prediction with registered counselling. B.Tech CSE, Shiv Nadar University (2025). Previously software engineer at Chegg India (data/ETL, Business Intelligence). Most of my current work lives in private repositories — this profile is the short, visual version.
+<img src="assets/city.svg" alt="Project city — Forma, Halo, CloudDeck, SmartXpense, Wallpaper Carousel, Steer-U" width="100%"/>
 
-<img src="assets/projects.svg" alt="Forma, Halo, CloudDeck, SmartXpense, Wallpaper Carousel, Steer-U" width="100%"/>
+<img src="assets/projects.svg" alt="Project cards" width="100%"/>
 
-<img src="assets/stack.svg" alt="How I build — performance is a feature" width="100%"/>
+<img src="assets/orbit.svg" alt="Tech stack orbit — Rust, Kotlin, TypeScript, Python, Next.js, Firebase, Compose, wgpu" width="100%"/>
 
-**Stack:** Rust · Kotlin/Jetpack Compose · TypeScript/Next.js · Python · Firebase
+<img src="assets/dashboard.svg" alt="Holographic ID badge and measured build-time improvements" width="100%"/>
+
+Chief Architect (founding team) at **Steer-U**, building a guidance platform that pairs computerised prediction with registered counselling. B.Tech CSE, Shiv Nadar University (2025). Previously software engineer at Chegg India (data/ETL, Business Intelligence). Most of my current work lives in private repositories — this profile is the visual version.
 
 ## GitHub activity
 
