@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="420" viewBox="0 0 1200 420">
+<defs>
+<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#050816"/><stop offset=".5" stop-color="#141038"/><stop offset="1" stop-color="#032b3a"/></linearGradient>
+<linearGradient id="txt" x1="0" x2="1"><stop offset="0" stop-color="#fff"/><stop offset=".55" stop-color="#a5b4fc"/><stop offset="1" stop-color="#22d3ee"/></linearGradient>
+<linearGradient id="cube1" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#818cf8"/><stop offset="1" stop-color="#312e81"/></linearGradient>
+<linearGradient id="cube2" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#22d3ee"/><stop offset="1" stop-color="#155e75"/></linearGradient>
+<filter id="glow"><feGaussianBlur stdDeviation="18" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+</defs>
+<rect width="1200" height="420" rx="24" fill="url(#bg)"/>
+<g stroke="#6366f1" stroke-opacity=".16"><path d="M0 0V420"/><path d="M60 0V420"/><path d="M120 0V420"/><path d="M180 0V420"/><path d="M240 0V420"/><path d="M300 0V420"/><path d="M360 0V420"/><path d="M420 0V420"/><path d="M480 0V420"/><path d="M540 0V420"/><path d="M600 0V420"/><path d="M660 0V420"/><path d="M720 0V420"/><path d="M780 0V420"/><path d="M840 0V420"/><path d="M900 0V420"/><path d="M960 0V420"/><path d="M1020 0V420"/><path d="M1080 0V420"/><path d="M1140 0V420"/><path d="M1200 0V420"/><path d="M0 0H1200"/><path d="M0 60H1200"/><path d="M0 120H1200"/><path d="M0 180H1200"/><path d="M0 240H1200"/><path d="M0 300H1200"/><path d="M0 360H1200"/><path d="M0 420H1200"/></g>
+<circle cx="980" cy="80" r="150" fill="#6366f1" opacity=".28" filter="url(#glow)"><animate attributeName="cy" values="80;120;80" dur="8s" repeatCount="indefinite"/></circle>
+<circle cx="1080" cy="340" r="120" fill="#06b6d4" opacity=".25" filter="url(#glow)"><animate attributeName="cy" values="340;300;340" dur="9s" repeatCount="indefinite"/></circle>
+<g transform="translate(880,120)"><animateTransform attributeName="transform" type="translate" values="880,120;880,100;880,120" dur="6s" repeatCount="indefinite"/>
+<polygon points="90,0 180,45 90,90 0,45" fill="url(#cube2)" opacity=".95"/>
+<polygon points="0,45 90,90 90,190 0,145" fill="url(#cube1)"/>
+<polygon points="180,45 90,90 90,190 180,145" fill="#1e1b4b"/>
+<polygon points="90,0 180,45 90,90 0,45" fill="none" stroke="#a5f3fc" stroke-opacity=".7"/>
+</g>
+<g transform="translate(760,250) scale(.55)"><animateTransform attributeName="transform" type="translate" values="760,250;760,235;760,250" dur="5s" repeatCount="indefinite"/>
+<polygon points="90,0 180,45 90,90 0,45" fill="#f472b6" opacity=".9"/><polygon points="0,45 90,90 90,190 0,145" fill="#831843"/><polygon points="180,45 90,90 90,190 180,145" fill="#500724"/></g>
+<text x="56" y="118" font-family="Segoe UI,Helvetica,Arial" font-size="24" letter-spacing="6" fill="#67e8f9">HELLO, I BUILD SOFTWARE</text>
+<text x="52" y="205" font-family="Segoe UI,Helvetica,Arial" font-size="86" font-weight="800" fill="url(#txt)">Ribhav Jain</text>
+<text x="56" y="258" font-family="Segoe UI,Helvetica,Arial" font-size="30" fill="#e0e7ff">Chief Architect (founding team) · Steer-U</text>
+<text x="56" y="305" font-family="Segoe UI,Helvetica,Arial" font-size="21" fill="#94a3b8">Fast. Light. Measured. Native where it matters.</text>
+<g font-family="Segoe UI,Helvetica,Arial" font-size="17" font-weight="700">
+<rect x="56" y="332" width="118" height="38" rx="19" fill="#312e81" stroke="#818cf8"/><text x="82" y="357" fill="#c7d2fe">RUST</text>
+<rect x="188" y="332" width="150" height="38" rx="19" fill="#083344" stroke="#22d3ee"/><text x="212" y="357" fill="#a5f3fc">KOTLIN</text>
+<rect x="352" y="332" width="190" height="38" rx="19" fill="#3b0764" stroke="#c084fc"/><text x="376" y="357" fill="#e9d5ff">TYPESCRIPT</text>
+</g></svg>
