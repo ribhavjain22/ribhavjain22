@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="190" viewBox="0 0 1200 190">
+<defs><linearGradient id="g" x1="0" x2="1"><stop offset="0" stop-color="#111827"/><stop offset="1" stop-color="#1e1b4b"/></linearGradient></defs>
+<rect width="1200" height="190" rx="24" fill="url(#g)"/>
+<text x="48" y="58" font-family="Segoe UI,Helvetica,Arial" font-size="22" letter-spacing="5" fill="#67e8f9">HOW I BUILD</text>
+<text x="48" y="108" font-family="Segoe UI,Helvetica,Arial" font-size="34" font-weight="700" fill="#fff">Performance is a feature.</text>
+<text x="48" y="148" font-family="Segoe UI,Helvetica,Arial" font-size="19" fill="#94a3b8">Measured numbers over claims · no Electron where native will do · honest limits, stated plainly</text>
+</svg>
