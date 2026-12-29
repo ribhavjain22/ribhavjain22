@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="40" viewBox="0 0 640 40">
+<style>.t{font-family:ui-monospace,Menlo,Consolas,monospace;font-size:20px;fill:#38bdf8}</style>
+<text class="t" x="0" y="26">Building
+<tspan><animate attributeName="opacity" values="1;1;0;0" keyTimes="0;0.22;0.25;1" dur="12s" repeatCount="indefinite"/> Forma — offline-first fitness</tspan>
+<tspan x="88"><animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.25;0.28;0.47;0.5;1" dur="12s" repeatCount="indefinite"/>Halo — Rust dynamic bar for Windows</tspan>
+<tspan x="88"><animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.5;0.53;0.72;0.75;1" dur="12s" repeatCount="indefinite"/>CloudDeck — one manager, every cloud</tspan>
+<tspan x="88"><animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;0.75;0.78;0.97;1" dur="12s" repeatCount="indefinite"/>SmartXpense — finance from SMS</tspan>
+</text>
+<rect x="620" y="8" width="10" height="22" fill="#38bdf8"><animate attributeName="opacity" values="1;0;1" dur="1s" repeatCount="indefinite"/></rect>
+</svg>
