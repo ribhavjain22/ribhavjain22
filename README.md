@@ -12,9 +12,9 @@ I am a builder. Since graduating from **Shiv Nadar University (B.Tech CSE, 2025)
 
 <img src="assets/scene-smartxpense.png" alt="SmartXpense — personal finance from bank SMS" width="100%"/>
 
-<img src="assets/scene-wallpaper.svg" alt="Wallpaper Carousel — fresh wallpapers, zero idle cost" width="100%"/>
+<img src="assets/scene-wallpaper.png" alt="Wallpaper Carousel — fresh wallpapers, zero idle cost" width="100%"/>
 
-<img src="assets/scene-steeru.svg" alt="Steer-U — guidance people can trust" width="100%"/>
+<img src="assets/scene-steeru.png" alt="Steer-U — guidance people can trust" width="100%"/>
 
 <img src="assets/city.svg" alt="Project city" width="100%"/>
 
