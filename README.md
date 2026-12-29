@@ -1,4 +1,6 @@
-# Ribhav Jain
+<p align="center"><img src="assets/banner.svg" alt="Ribhav Jain — Chief Architect (founding team), Steer-U" width="100%"/></p>
+
+<p align="center"><img src="assets/typing.svg" alt="Currently building Forma, Halo, CloudDeck, SmartXpense"/></p>
 
 Chief Architect (founding team) at **Steer-U**, building a guidance platform that pairs computerised prediction with registered counselling. B.Tech CSE, Shiv Nadar University (2025). Previously software engineer at Chegg India (data/ETL, Business Intelligence).
 
@@ -22,3 +24,10 @@ Performance is a feature: measured numbers over claims, optimised builds, no Ele
 
 - LinkedIn: https://www.linkedin.com/in/ribhav-jain-2bb21a184/
 - Email: empyreanprogenitor@gmail.com
+
+## GitHub activity
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=ribhavjain22&show_icons=true&count_private=true&include_all_commits=true&theme=tokyonight&hide_border=true" alt="GitHub stats" height="165"/>
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=ribhavjain22&theme=tokyonight&hide_border=true" alt="GitHub streak" height="165"/>
+</p>
